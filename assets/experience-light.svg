@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
   <title id="title">Experience</title>
-  <desc id="desc">IdeaSoft: Frontend Developer Intern, Mar – Sep 2025. Egemsoft: Software testing and test automation intern, Jul – Aug 2026, alongside the TNC Group project-based software engineering training in the evenings (web, mobile, SQL). Ailways: Software Developer Intern, Sep 2026 – present. Next level: coming soon.</desc>
+  <desc id="desc">IdeaSoft: Frontend Developer Intern, Mar – Aug 2025. Egemsoft: Software testing and test automation intern, Jul – Aug 2026, alongside the Software Persona project-based software engineering training in the evenings (web, mobile, SQL). Ailways: Software Developer Intern, Sep 2026 – present. Next level: coming soon.</desc>
   <style>
     text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
     .eyebrow { font-size: 15px; font-weight: 700; letter-spacing: 2.4px; fill: #5E5873; }
@@ -91,7 +91,7 @@
     <rect class="lv" x="64" y="240" width="52" height="22" rx="11"/>
     <text class="lv-text" x="90" y="256" text-anchor="middle">LV 1</text>
     <text class="company" x="64" y="314">IdeaSoft</text><text class="role" x="64" y="334">Frontend Developer Intern</text>
-    <text class="date" x="64" y="354">Mar – Sep 2025</text>
+    <text class="date" x="64" y="354">Mar – Aug 2025</text>
   </g>
   <g>
     <rect class="platform" x="324" y="240" width="236" height="18" rx="5"/>
@@ -124,7 +124,7 @@
     <rect class="buff-timer" x="342" y="86" width="226" height="4" rx="2"/>
     <path class="bolt" d="M350 96 l-6 11 h5 l-3 9 l9 -13 h-5 l3 -7 z"/>
     <text class="buff-eyebrow" x="362" y="109">BUFF ACTIVE</text>
-    <text class="buff-title" x="344" y="132">TNC Group training</text>
+    <text class="buff-title" x="344" y="132" style="font-size:17px">Software Persona training</text>
     <text class="buff-note" x="344" y="152">Evenings · Jul – Aug 2026</text>
     <text class="buff-gain" x="344" y="169">+ Web, mobile, SQL</text>
   </g>

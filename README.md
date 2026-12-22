@@ -27,7 +27,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
-  <img src="assets/experience-light.svg" alt="Experience. Ailways: Software Developer Intern, Sep 2026 – present. Egemsoft: Software Testing and Test Automation Intern, Jul – Aug 2026, alongside the TNC Group project-based software engineering training in the evenings. IdeaSoft: Frontend Developer Intern, Mar – Sep 2025. Next level: coming soon." width="100%">
+  <img src="assets/experience-light.svg" alt="Experience. Ailways: Software Developer Intern, Sep 2026 – present. Egemsoft: Software Testing and Test Automation Intern, Jul – Aug 2026, alongside the Software Persona project-based software engineering training in the evenings. IdeaSoft: Frontend Developer Intern, Mar – Aug 2025. Next level: coming soon." width="100%">
 </picture>
 </p>
 
@@ -36,6 +36,6 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/education-dark.svg">
-  <img src="assets/education-light.svg" alt="Education. Bahçeşehir University: B.Sc. Software Engineering (double major), 2022 – January 2027. Bahçeşehir University: B.Sc. Computer Education and Instructional Technology, 2021 – June 2026. Universidad San Jorge, Zaragoza: Erasmus exchange, 2025–2026. Languages: Turkish (native), English (advanced), Spanish (A1)." width="100%">
+  <img src="assets/education-light.svg" alt="Education. Bahçeşehir University: B.Sc. Software Engineering (double major), 2022 – January 2027. Bahçeşehir University: Bachelor’s in Computer Education and Instructional Technology, 2021 – July 2026. Universidad San Jorge, Zaragoza: Erasmus exchange, 2025–2026. Languages: Turkish (native), English (advanced), Spanish (A1)." width="100%">
 </picture>
 </p>
