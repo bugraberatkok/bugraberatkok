@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
   <title id="title">Experience</title>
-  <desc id="desc">IdeaSoft: Frontend Developer Intern, Mar – Aug 2025. Egemsoft: Software testing and test automation intern, Jul – Aug 2026, alongside the Software Persona project-based software engineering training in the evenings (web, mobile, SQL). Ailways: Software Developer Intern, Sep 2026 – present. Next level: coming soon.</desc>
+  <desc id="desc">IdeaSoft: Frontend Developer Intern, Mar – Aug 2025. Egemsoft: Software testing and test automation intern, Jul – Aug 2026, alongside the Software Persona project-based software engineering training in the evenings (web, mobile, SQL). Ailways: Software Developer Intern, Sep – Dec 2026. Next level: a full-time role, coming soon.</desc>
   <style>
     text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
     .eyebrow { font-size: 15px; font-weight: 700; letter-spacing: 2.4px; fill: #B8B2CE; }
@@ -23,8 +23,6 @@
     .gain { font-size: 16px; font-weight: 700; fill: #F5C84C; opacity: 0; animation: gain 13s linear infinite; }
     .bug-egem { transform-box: fill-box; transform-origin: center bottom; animation: squash 13s linear infinite; }
     .legs { animation: wiggle .25s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
-    .lv-now { fill: #F5C84C; stroke: #F5C84C; }
-    .lv-now-text { fill: #1F1A33; }
     .buff { opacity: 0; animation: buff 13s linear infinite; }
     .buff-card { fill: #2A2443; stroke: #F5C84C; stroke-width: 2; }
     .buff-timer { fill: #F5C84C; transform-box: fill-box; transform-origin: left center; animation: timer 13s linear infinite; }
@@ -70,7 +68,7 @@
   </style>
 
   <rect x="0.75" y="0.75" width="1198.5" height="388.5" rx="20" fill="#1F1A33" stroke="#3B3457" stroke-width="1.5"/>
-  <text class="eyebrow" x="64" y="62">CAREER MODE · STILL IN THE TUTORIAL</text>
+  <text class="eyebrow" x="64" y="62">CAREER MODE · TUTORIAL COMPLETE</text>
   <text class="title" x="62" y="106">Experience</text>
 
   <text class="hud" x="830" y="62" text-anchor="end">XP</text>
@@ -82,7 +80,7 @@
     <rect x="844" y="150" width="52" height="22" rx="11"/>
     <text class="lv-text" x="870" y="166" text-anchor="middle">LV 4</text>
     <text class="ghost-title" x="844" y="224">???</text>
-    <text class="ghost-note" x="844" y="244">coming soon</text>
+    <text class="ghost-note" x="844" y="244">full-time role, coming soon</text>
   </g>
 
   <g>
@@ -104,10 +102,10 @@
   <g>
     <rect class="platform" x="584" y="210" width="236" height="18" rx="5"/>
     <rect class="grass" x="584" y="210" width="236" height="5" rx="2.5"/>
-    <rect class="lv lv-now" x="584" y="180" width="96" height="22" rx="11"/>
-    <text class="lv-text lv-now-text" x="632" y="196" text-anchor="middle">LV 3 · NOW</text>
+    <rect class="lv" x="584" y="180" width="52" height="22" rx="11"/>
+    <text class="lv-text" x="610" y="196" text-anchor="middle">LV 3</text>
     <text class="company" x="584" y="254">Ailways</text><text class="role" x="584" y="274">Software Developer Intern</text>
-    <text class="date" x="584" y="294">Sep 2026 – present</text>
+    <text class="date" x="584" y="294">Sep – Dec 2026</text>
   </g>
   <g transform="translate(425 228) scale(1)"><g class="bug-egem">
       <g class="legs" stroke="#FAF9FD" stroke-width="1.6" stroke-linecap="round">

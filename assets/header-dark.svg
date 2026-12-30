@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
   <title id="title">Buğra Berat Kök</title>
-  <desc id="desc">Software Engineering student and full-stack developer, Software Developer Intern at Ailways. A software life cycle loops beside the name: plan, design, build, test, deploy, maintain.</desc>
+  <desc id="desc">Software engineer and full-stack developer, open to full-time software roles. A software life cycle loops beside the name: plan, design, build, test, deploy, maintain.</desc>
   <defs>
     <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#3B3457"/></pattern>
     <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#1F1A33"/><stop offset=".55" stop-color="#1F1A33" stop-opacity=".85"/><stop offset="1" stop-color="#1F1A33" stop-opacity="0"/></linearGradient>
@@ -57,7 +57,7 @@
   <rect x="600" y="1.5" width="260" height="317" fill="url(#fade)"/>
 
   <g class="intro">
-    <text class="eyebrow" x="64" y="76">SOFTWARE ENGINEERING STUDENT · FULL-STACK DEVELOPER</text>
+    <text class="eyebrow" x="64" y="76">SOFTWARE ENGINEER · FULL-STACK DEVELOPER</text>
     <text class="name" x="61" y="146">Buğra Berat Kök</text>
     <g><rect x="64" y="180" width="12" height="12" rx="2.5" fill="#F5C84C"/>
       <text class="phrase" style="animation-delay:0s" x="90" y="202">Full-stack applications</text>
@@ -68,7 +68,7 @@
   </g>
   <circle cx="70" cy="248" r="6" fill="#F5C84C"/>
   <circle class="pulse-ring" cx="70" cy="248" r="6"/>
-  <text class="now" x="90" y="255">Software Developer Intern at <tspan>Ailways</tspan></text>
+  <text class="now" x="90" y="255">Open to <tspan>full-time software roles</tspan></text>
 
   <circle class="track" cx="952" cy="160" r="104"/>
   <circle class="hub" cx="952" cy="160" r="74"/>

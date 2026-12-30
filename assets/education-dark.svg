@@ -3,6 +3,7 @@
   <desc id="desc">B.Sc. Software Engineering (double major) at Bahçeşehir University, 2022 to January 2027. B.Sc. Computer Education and Instructional Technology at Bahçeşehir University, 2021 to July 2026. Erasmus exchange at Universidad San Jorge, Zaragoza, 2025–2026. Languages: Turkish (native), English (advanced), Spanish (A1).</desc>
   <defs>
     <linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="bar1"><rect x="64" y="188" width="576" height="14" rx="7"/></clipPath>
     <clipPath id="bar2"><rect x="64" y="324" width="576" height="14" rx="7"/></clipPath>
   </defs>
   <style>
@@ -12,11 +13,9 @@
     .degree { font-size: 22px; font-weight: 700; fill: #FAF9FD; }
     .school { font-size: 16px; fill: #B8B2CE; }
     .when { font-size: 15px; font-weight: 700; fill: #F5C84C; }
-    .track { fill: #3B3457; }
-    .fill { fill: #F5C84C; transform-box: fill-box; transform-origin: left center; animation: load 12s cubic-bezier(.3, .8, .4, 1) infinite; }
     .fill-done { fill: #F5C84C; }
     .shine { animation: shine 4s ease-in-out infinite; }
-    .status { font-family: 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; font-size: 16px; fill: #B8B2CE; opacity: 0; animation: status 12s linear infinite; }
+    .status { font-family: 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; font-size: 16px; fill: #B8B2CE; }
     .cursor { fill: #F5C84C; animation: blink 1s steps(1) infinite; }
     .card { fill: #2A2443; stroke: #4A4268; stroke-width: 1.5; }
     .route { fill: none; stroke: #5A4A94; stroke-width: 2; stroke-dasharray: 4 7; }
@@ -34,8 +33,6 @@
     .ola rect, .ola path { fill: #F5C84C; }
     .ola text { font-size: 14px; font-weight: 700; fill: #1F1A33; }
 
-    @keyframes load { 0% { transform: scaleX(0); } 18% { transform: scaleX(.86); } 80% { transform: scaleX(.95); } 94% { transform: scaleX(.95); opacity: 1; } 99% { transform: scaleX(.95); opacity: 0; } 100% { transform: scaleX(0); opacity: 0; } }
-    @keyframes status { 0% { opacity: 0; } 2%, 23% { opacity: 1; } 25%, 100% { opacity: 0; } }
     @keyframes shine { 0% { transform: translateX(-140px); } 60%, 100% { transform: translateX(616px); } }
     @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
     @keyframes hola { 0%, 70% { opacity: 0; transform: translateY(6px); } 74%, 96% { opacity: 1; transform: none; } 100% { opacity: 0; } }
@@ -43,21 +40,19 @@
 
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; }
-      .fill { transform: scaleX(.95); }
-      .status:first-of-type { opacity: 1; }
     }
   </style>
 
   <rect x="0.75" y="0.75" width="1198.5" height="408.5" rx="20" fill="#1F1A33" stroke="#3B3457" stroke-width="1.5"/>
-  <text class="eyebrow" x="64" y="62">STATUS: LOADING DEGREE</text>
+  <text class="eyebrow" x="64" y="62">STATUS: 2 DEGREES LOADED</text>
   <text class="title" x="62" y="106">Education</text>
 
   <text class="degree" x="64" y="152">B.Sc. Software Engineering</text>
   <text class="school" x="64" y="176">Bahçeşehir University · double major · 2022–2027</text>
-  <text class="when" x="640" y="152" text-anchor="end">graduating Jan 2027</text>
-  <rect class="track" x="64" y="188" width="576" height="14" rx="7"/>
-  <rect class="fill" x="64" y="188" width="576" height="14" rx="7"/>
-  <text class="status" style="animation-delay:0.00s" x="64" y="224">&gt; compiling final exams…</text><text class="status" style="animation-delay:-9.00s" x="64" y="224">&gt; linking capstone project… ✓</text><text class="status" style="animation-delay:-6.00s" x="64" y="224">&gt; waiting for graduation…</text><text class="status" style="animation-delay:-3.00s" x="64" y="224">&gt; almost there</text>
+  <text class="when" x="640" y="152" text-anchor="end">✓ completed January 2027</text>
+  <rect class="fill-done" x="64" y="188" width="576" height="14" rx="7"/>
+  <g clip-path="url(#bar1)"><rect class="shine" x="64" y="188" width="120" height="14" fill="url(#shine)"/></g>
+  <text class="status" x="64" y="224">&gt; build successful: 2 degrees, 0 errors <tspan class="cursor">_</tspan></text>
 
   <text class="degree" x="64" y="272">Computer Education and Instructional Technology</text>
   <text class="school" x="64" y="296">Bahçeşehir University · 2021–2026</text>

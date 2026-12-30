@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Buğra Berat Kök, Software Engineering student and full-stack developer, Software Developer Intern at Ailways" width="100%">
+  <img src="assets/header-light.svg" alt="Buğra Berat Kök, software engineer and full-stack developer, open to full-time software roles" width="100%">
 </picture>
 </p>
 
@@ -27,7 +27,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
-  <img src="assets/experience-light.svg" alt="Experience. Ailways: Software Developer Intern, Sep 2026 – present. Egemsoft: Software Testing and Test Automation Intern, Jul – Aug 2026, alongside the Software Persona project-based software engineering training in the evenings. IdeaSoft: Frontend Developer Intern, Mar – Aug 2025. Next level: coming soon." width="100%">
+  <img src="assets/experience-light.svg" alt="Experience. Ailways: Software Developer Intern, Sep – Dec 2026. Egemsoft: Software Testing and Test Automation Intern, Jul – Aug 2026, alongside the Software Persona project-based software engineering training in the evenings. IdeaSoft: Frontend Developer Intern, Mar – Aug 2025. Next level: a full-time role, coming soon." width="100%">
 </picture>
 </p>
 
